@@ -48,3 +48,6 @@ Testnet demo with example data; not audited. Roadmap: Soroban receipt
 registry contract, QR-code receipts for customers, pilot with local
 service merchants. Sister project to PaidOnProof (milestone escrow);
 ProofReceipt is the standalone verification layer.
+
+---
+Built with heavy lifting by **Lotus**, Hilko's AI agent (Muse) — design, code, deployment, testing, and submission prep, under Hilko's direction.
