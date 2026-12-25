@@ -1,0 +1,23 @@
+{
+  "network": "stellar-testnet",
+  "receipt": {
+    "id": "PR-DEMO-001",
+    "merchant": "Example Mural Co.",
+    "customer": "Example Cafe",
+    "job": "80 sq ft wall mural",
+    "total_usd": 2800,
+    "completed": "2026-12-25"
+  },
+  "invoice_sha256": "c8917299b4c2e92e19fd3d1d47de2ee12090c0fb405d17e963deddb53c8447ee",
+  "proof_sha256": "b591b095669899080671f1119449ec02428a33e0a1787cee072881acf9557714",
+  "anchor_sha256": "3d0b3a23f15e0a2c3954c2df34728f9263874b214811d42ce2657cfebb6df999",
+  "confirm_sha256": "e79165873906812d136e5874920e0ac6e8bb6697b1fa2283cb88699a2cb0d2af",
+  "merchant_account": "GAQQPI2QIDKJUA35CKNMHJM34EHJ6MNRPPKICJ4AB264O7CLZ5T2UM5G",
+  "customer_account": "GDGR4RZXYOUD3INZ46OXODYTLFWCH7XG3FALQPKEIWZOSTVF2B5LGXMO",
+  "anchor_tx": "170762a7c1dfd6fe07d24279c87b8ca7480aebc206f7f232263a382030a29a02",
+  "confirm_tx": "3bbacc1e8cde59070da2f0798b2e2953fbf1b331f133a0e4a0f94d344a02e47f",
+  "explorer": [
+    "https://stellar.expert/explorer/testnet/tx/170762a7c1dfd6fe07d24279c87b8ca7480aebc206f7f232263a382030a29a02",
+    "https://stellar.expert/explorer/testnet/tx/3bbacc1e8cde59070da2f0798b2e2953fbf1b331f133a0e4a0f94d344a02e47f"
+  ]
+}
